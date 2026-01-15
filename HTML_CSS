@@ -1,0 +1,370 @@
+<button class="subscribe_button">
+    SUBSCRIBE
+</button>
+
+<button class="join_button">
+    JOIN
+</button>
+
+<button class="tweet_button">
+    TWEET
+</button>
+
+
+<style>
+    .subscribe_button{
+        background-color: rgb(200, 0, 0);
+        color:white;
+        border-style: none;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        padding-left: 10px;
+        padding-right:10px;
+        border-radius: 5px;
+        cursor: pointer;
+        vertical-align: top;
+    }
+
+    .subscribe_button:hover{
+        opacity: 0.25;
+    transition: 0.15s;
+    
+    }
+
+   
+    
+
+       
+    
+    .join_button{
+        color:rgba(17, 119, 227, 0.763);
+        background-color: rgb(255,255, 255);
+        border-style: solid;
+        border-color:rgba(17, 119, 227, 0.763); 
+        margin-left: 15px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        padding-right: 20px;
+        padding-left: 20px;
+        vertical-align: top;
+
+    }
+    .join_button:hover{
+        background-color:rgba(17, 119, 227, 0.763);
+        color: white;
+        transition:0.15s;
+
+    }
+    .join_button:active{
+        opacity: 0.7;
+
+    }
+
+
+
+
+
+    .tweet_button{
+        margin-left: 15px;
+        background-color: rgba(17, 119, 227, 0.763);
+        color:rgb(255,255, 255);
+        border-style: none;
+        padding-top: 10px;
+        padding-bottom: 12px;
+        padding-right: 20px;
+        padding-left: 20px;
+        border-radius: 50px;
+        font-size: 15px;
+        vertical-align: top;
+        text-align: justify ;
+    }
+
+    .tweet_button:hover{
+        box-shadow:10px 10px 10px rgba(0, 0, 0, 0.751);
+        transition: 0.15s;
+    }
+</style>
+
+
+
+<br>
+<button class="Uber">
+    Request Now
+</button>
+<button class="Amazon">
+    Add To Cart
+</button>
+<button class="singUp">
+    Sign Up
+</button>
+<button class="bootstrap">
+    Get started
+</button>
+<button class="Download">
+    Download
+</button>
+<br>
+
+<button class="linkedIn">
+    Apply on company website 
+</button>
+
+<button class="save">
+    Save
+</button>
+
+
+
+
+
+<style>
+    .uber{
+        background-color: rgb(39, 38, 38);
+        color:white;
+        margin-top: 50px;
+        padding-left: 10px;
+        padding-right: 20px;
+        padding
+        cursor: pointer;
+        height:40px;
+        border:none;
+
+        
+    }
+    .uber:hover{
+        opacity: 0.8;
+        transition: 0.15s;
+    }
+    .uber:active{
+        opacity: 0.2;
+        transition: 0.15s;
+    }
+    .amazon{
+        background-color: #f0ec2f;
+        padding-top: 20px;
+        padding-bottom: 20px;
+        padding-right: 20px;
+        padding-left: 20px;
+        margin-left: 15px;
+        border:none;
+        border-radius: 35px;
+        font-weight: bold;
+
+    }
+    .amazon:hover{
+        background-color: black;
+        color:#f0ec2f;
+        transition: 0.15s;
+    }
+    .singup{
+        background-color:  rgba(46, 164, 46, 0.807);
+        color:rgb(255,255,255);
+        margin-left: 15px;
+        border:none;
+        padding-bottom: 20px;
+        padding-top: 20px;
+        padding-right: 30px;
+        padding-left: 30px;
+        
+        border-radius: 10px;
+        font-weight: bold;
+        
+    }
+    .singup:hover{
+        box-shadow: 10px 10px 10px rgba(52, 51, 51, 0.951);
+    }
+    .bootstrap{
+        background-color:  rgb(121,82,179);
+        color: white;
+        margin-left: 25px;
+        padding-bottom: 20px;
+        padding-top: 20px;
+        padding-right: 30px;
+        padding-left: 30px;
+        border:none;
+        
+        border-radius: 10px;
+        font-size: medium;
+    }
+    .bootstrap:hover{
+        opacity: 0.5;
+        transition: 0.15s;
+    }
+    .bootstrap:active{
+        opacity: 0.2;
+    }
+    .download{
+        background-color: white;
+        color:rgb(121, 115, 115);
+        border: none;
+        margin-left: 25px;
+        border-style: solid;
+        border-width: 1px;
+        padding-left: 20px;
+        padding-right: 20px;
+        padding-bottom: 20px;
+        padding-top: 20px;
+        font-size: medium;
+        border-radius: 5px;
+        font-weight: bold;
+    }
+    .download:hover{
+        background-color:rgb(121, 115, 115); 
+        color:white;
+        transition:0.15s;
+    }
+    .linkedIn{
+        background-color: rgb(10, 102, 194);
+        border:none;
+        margin-top: 40px;
+        padding-left: 20px;
+        padding-right: 20px;
+        padding-top: 20px;
+        padding-bottom: 20px;
+        color:white;
+        border-radius: 30px;
+        font-weight: bold;
+    }
+    .linkedIn:hover{
+        box-shadow: 10px 10px 10px black;
+    }
+    .save{
+        background-color: white;
+        margin-left: 30px;
+
+        font-weight: bold;
+        color:rgb(10, 102, 194);
+        border-color: rgba(55, 55, 239, 0.833);
+        padding-left: 30px;
+        padding-right: 30px;
+        padding-top:20px;
+        padding-bottom: 20px;
+        border-radius: 30px;
+        font-weight: bold;
+       
+    }
+    .save:hover{
+        opacity: 0.5;
+        transition: 0.15s;
+    }
+    .save:active{
+        opacity: 0.2;
+        transition: 0.15s;
+
+    }
+
+</style>
+
+
+<button class="excerise4">
+    Back 
+</button>
+<a class="google1" href="https://www.google.com/">1</a>
+<a class="google2" href="https://www.google.com/">2</a>
+<a class="google3" href="https://www.google.com/">3</a>
+<a class="google4" href="https://www.google.com/">4</a>
+<a class="google5" href="https://www.google.com/">5</a>
+<button class="next">Next</button>
+
+<button class="Stretch">
+    Stretch
+</button>
+<button class="shadow">
+    Shadow
+</button>
+<button class="one">
+    One
+</button>
+<button class="two">
+    Two
+</button>
+<button class="three">
+    Three
+</button>
+
+<style>
+.excerise4{
+    margin-left:30px ;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    cursor: pointer;
+    
+    font-size: medium;
+}
+
+    .google1{
+        margin-left: 10px;
+    }
+
+    .google2{
+        margin-left: 5px;
+    }
+    .google3{
+        margin-left: 5px;
+    }
+    .google4{
+        margin-left: 5px;
+    }
+    .google5{
+        margin-left: 5px;
+    }   
+    .next{
+        margin-left:10px ;
+        padding-left: 10px;
+        padding-right: 10px;
+        padding-bottom: 10px;
+        padding-top: 10px;
+        font-size: medium;
+        cursor: pointer;
+
+    }
+    .stretch{
+        margin-left: 20px;
+        background-color:  rgb(27, 149, 27);
+        color:white;
+        padding-left: 20px;
+        padding-right: 20px;
+        padding-bottom: 20px;
+        padding-top: 20px;
+        border: none;
+        margin-top: 30px;
+        margin-right: 20px;
+    }
+
+        
+    .stretch:hover{
+        
+        padding-left: 36px;
+        padding-right: 36px;
+        padding-bottom: 18px;
+        padding-top: 18px;
+        cursor: pointer;
+    }
+    .shadow{
+    background-color: green;
+    color: white;
+    border: none;
+    font-size: 18px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-left: 16px;
+    padding-right: 16px;
+    cursor: pointer;
+    box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.3);
+
+
+    }
+    .shadow:active {
+    margin-top: 3px;
+    margin-left: 3px;
+    box-shadow: none;
+}
+    
+    
+
+</style>
+
+
+
